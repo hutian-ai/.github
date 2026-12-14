@@ -1,7 +1,7 @@
 <p align="center"><a href="https://github.com/hutian-ai">简体中文</a> · <strong>English</strong></p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/hutian-ai/.github/main/profile/assets/hutian-workshop.jpg" alt="Hutian 壶天. A moonlit stone bridge leads to a workshop with the lights still on." width="100%" />
+  <img src="https://raw.githubusercontent.com/hutian-ai/.github/main/profile/assets/hutian-moon-gate.png" alt="Hutian 壶天. A shared world. Work that lasts. The emerald mark sits above a mountain lake." width="100%" />
 </p>
 
 ## [Hutian World](https://github.com/hutian-ai/hutian-world)
