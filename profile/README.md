@@ -1,7 +1,7 @@
 <p align="center"><strong>简体中文</strong> · <a href="https://github.com/hutian-ai/.github/blob/main/profile/README.en.md">English</a></p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/hutian-ai/.github/main/profile/assets/hutian-moon-gate.png" alt="壶天 Hutian · 让角色持续，让成果积累。翡翠绿标志悬于山水之间。" width="100%" />
+  <img src="https://raw.githubusercontent.com/hutian-ai/.github/main/profile/assets/hutian-moon-gate.webp" alt="壶天 Hutian · 让角色持续，让成果积累。翡翠绿标志悬于山水之间。" width="100%" />
 </p>
 
 ## 壶天 · Hutian
