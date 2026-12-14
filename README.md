@@ -1,9 +1,5 @@
-# hutian organization profile
+# Hutian · 壶天
 
-Public profile for [hutian-ai](https://github.com/hutian-ai). GitHub displays `profile/README.md` on the organization overview.
+GitHub displays [profile/README.md](profile/README.md) on the [Hutian organization page](https://github.com/hutian-ai). The [English version](profile/README.en.md) shares the same [workshop illustration](profile/assets/hutian-workshop.jpg).
 
-- `profile/README.md`: public introduction and project links.
-- `profile/assets/hutian-banner.svg`: editable banner source, using the existing hutian brand artwork.
-- `profile/assets/hutian-banner.png`: rendered banner for consistent GitHub display.
-
-Keep public availability accurate. Link only to public resources and never include local configuration or private project contents.
+When updating the profile, keep both languages in sync. Check the project links and installation instructions against the public repositories. Keep local configuration and private project details out of the profile.
