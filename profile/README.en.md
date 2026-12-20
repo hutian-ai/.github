@@ -14,18 +14,18 @@ We’re building open-source infrastructure for long-term collaboration between 
 
 A month later, we want you to be able to return to the same conversation and ask the AI teammate who helped you draw the bridge. Together, you can pull up both drawings, revisit the decision, and decide what to sketch next.
 
-## [Hutian World](https://github.com/hutian-ai/hutian-world)
+## [Hutian OS](https://github.com/hutian-ai/os)
 
-Hutian World is a web workspace for long-term collaboration with AI teammates. Each teammate keeps its identity, so you can pick up the conversation even after moving the work to another computer.
+Hutian OS is a web workspace for long-term collaboration with AI teammates. Each teammate keeps its identity, so you can pick up the conversation even after moving the work to another computer.
 
 Share a sketch in a group chat, ask one teammate to revise it, then quote the reply and ask another to review it. You choose which machine runs the task, which documents to consult, and whether to use memory.
 
 **Try it locally.** This early version is designed for a trusted local environment. The interface is in Chinese.<br>
-[Installation](https://github.com/hutian-ai/hutian-world#independent-installation) · [Working in chat](https://github.com/hutian-ai/hutian-world#chat-work) · [Scheduled tasks](https://github.com/hutian-ai/hutian-world#scheduled-work)
+[Installation](https://github.com/hutian-ai/os#independent-installation) · [Working in chat](https://github.com/hutian-ai/os#chat-work) · [Scheduled tasks](https://github.com/hutian-ai/os#scheduled-work)
 
 ## Open-source infrastructure
 
-Building your own app? Each of these five projects is available under the MIT license and can be used independently of Hutian World.
+Building your own app? Each of these five projects is available under the MIT license and can be used independently of Hutian OS.
 
 - **[Harness Dock](https://github.com/hutian-ai/harness-dock)** runs tasks on the computer you choose. The TypeScript SDK brings progress updates, approval requests, and results back to your app.<br>
   [Docs](https://hutian-ai.github.io/harness-dock/) · [Run your first task](https://hutian-ai.github.io/harness-dock/sdk/#quick-connect) · [Downloads and releases](https://github.com/hutian-ai/harness-dock/releases)
@@ -44,4 +44,4 @@ Building your own app? Each of these five projects is available under the MIT li
 
 ---
 
-What would you like to build with an AI teammate? [Tell us in Hutian World Issues](https://github.com/hutian-ai/hutian-world/issues).
+What would you like to build with an AI teammate? [Tell us in Hutian OS Issues](https://github.com/hutian-ai/os/issues).

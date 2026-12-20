@@ -12,14 +12,14 @@
 
 我们希望，哪怕过了一个月，你也能回去问那位和你一起画桥的 AI 搭档。你们可以翻出两版图纸和当时的讨论，再决定下一笔画在哪儿。
 
-## [壶天工作台 · Hutian World](https://github.com/hutian-ai/hutian-world)
+## [壶天工作台 · Hutian OS](https://github.com/hutian-ai/os)
 
-Hutian World 是一个让你和 AI 搭档长期共事的 Web 工作台。每位 AI 成员都有固定的身份。即使换了执行任务的电脑，你也能在原来的对话里继续和同一位成员合作。
+Hutian OS 是一个让你和 AI 搭档长期共事的 Web 工作台。每位 AI 成员都有固定的身份。即使换了执行任务的电脑，你也能在原来的对话里继续和同一位成员合作。
 
 你可以把草图发到群里，请一位成员修改，再引用它的回复，交给另一位成员检查。用哪台电脑执行、查哪些资料、要不要调用记忆，都由你决定。
 
 **本地试用**　工作台目前是早期版本，使用中文界面，适合在可信的本地环境中运行。<br>
-[安装工作台](https://github.com/hutian-ai/hutian-world#independent-installation) · [在对话中协作](https://github.com/hutian-ai/hutian-world#chat-work) · [安排定时任务](https://github.com/hutian-ai/hutian-world#scheduled-work)
+[安装工作台](https://github.com/hutian-ai/os#independent-installation) · [在对话中协作](https://github.com/hutian-ai/os#chat-work) · [安排定时任务](https://github.com/hutian-ai/os#scheduled-work)
 
 ## 开源基础设施
 
@@ -42,4 +42,4 @@ Hutian World 是一个让你和 AI 搭档长期共事的 Web 工作台。每位 
 
 ---
 
-欢迎在 [工作台 Issues](https://github.com/hutian-ai/hutian-world/issues) 里说说你想和 AI 搭档一起做的事。
+欢迎在 [工作台 Issues](https://github.com/hutian-ai/os/issues) 里说说你想和 AI 搭档一起做的事。
